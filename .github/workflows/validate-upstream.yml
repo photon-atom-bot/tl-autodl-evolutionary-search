@@ -1,0 +1,14 @@
+name: Validate Busca evolutiva AutoDL
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    uses: alexandrepedrosaai/Windows-AGI-Mesh/.github/workflows/transfer-learning-validation-suite.yml@main
+    with:
+      source_ref: 400dfc0533c7026a6927762a875cdf8aa2b67516
+      validator_id: tl-autodl-evolutionary-search
